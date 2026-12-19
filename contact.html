@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Department of Computer Science &amp; Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Internal CSS -->
+  <style>
+    input:focus, textarea:focus { outline: 2px solid #141414; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-title">GEU · CSE</span><small>Department of CSE</small></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav id="mainNav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="campus.html">Campus</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <div class="badge-pill"><a href="index.html">Home</a> › Contact</div>
+      <h1>Contact Department</h1>
+      <p>Official office address, helpline numbers and enquiry form.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="container grid-2">
+        <div>
+          <h2>Get in Touch</h2>
+          <p>
+            📍 <b>Department &amp; Campus:</b> Department of Computer Science &amp; Engineering, 566/6, Bell Road, Society Area, Clement Town, Dehradun, Uttarakhand – 248002<br>
+            🏫 <b>University:</b> Graphic Era (Deemed to be University), Dehradun<br>
+            📞 <b>Toll-Free:</b> 1800 890 6027, 1800 270 1280<br>
+            💬 <b>WhatsApp:</b> +91 9520986895<br>
+            ✉️ <b>Email:</b> enquiry@geu.ac.in, admissions@geu.ac.in<br>
+            🕘 <b>Hours:</b> 8:00 AM – 8:00 PM (All days, including Sundays and public holidays)<br>
+            🌐 <b>Website:</b> <a href="https://geu.ac.in" target="_blank" rel="noopener">https://geu.ac.in</a>
+          </p>
+          <div class="map-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.883374120974!2d77.99056417618075!3d30.26890400789988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39092b9451ae8dfd%3A0xf39c46d34a152faa!2sGraphic%20Era%20Deemed%20to%20be%20University!5e0!3m2!1sen!2snl!4v1766655248766!5m2!1sen!2snl"
+              width="100%" height="220" style="border:0;display:block" allowfullscreen loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Graphic Era (Deemed to be University) Campus Map">
+            </iframe>
+          </div>
+        </div>
+
+        <div>
+          <h2>Send a Message</h2>
+          <form id="contactForm" novalidate>
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" placeholder="Enter your full name">
+            <div class="error-text" id="errName"></div>
+
+            <label for="email">Email address</label>
+            <input id="email" type="email" placeholder="you@example.com">
+            <div class="error-text" id="errEmail"></div>
+
+            <label for="phone">Phone number</label>
+            <input id="phone" type="tel" placeholder="+91 9876543210">
+            <div class="error-text" id="errPhone"></div>
+
+            <label for="subject">Subject / Course Interest</label>
+            <input id="subject" type="text" placeholder="e.g. B.Tech CSE Admissions">
+            <div class="error-text" id="errSubject"></div>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message here..."></textarea>
+            <div class="error-text" id="errMessage"></div>
+
+            <!-- Inline CSS -->
+            <button class="btn btn-dark" type="submit" style="margin-top:8px">Send Message</button>
+            <div class="success-box" id="formSuccess" role="status">✅ Thank you! Your message has been submitted successfully.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><h4>Department of CSE</h4><p>Graphic Era (Deemed to be University), Dehradun · NAAC Grade 'A+' · NIRF #48 · UGC Section 3 Recognised.</p><a href="https://geu.ac.in" target="_blank" rel="noopener">https://geu.ac.in</a></div>
+      <div><h4>Quick Links</h4><a href="index.html">← Return to Homepage</a><a href="about.html">About &amp; Academics</a><a href="campus.html">Campus &amp; Labs</a><a href="contact.html">Contact</a></div>
+      <div><h4>Contact</h4><p>566/6, Bell Road, Clement Town, Dehradun – 248002<br>Toll-Free: 1800 890 6027, 1800 270 1280<br>WhatsApp: +91 9520986895<br>enquiry@geu.ac.in, admissions@geu.ac.in<br>8:00 AM – 8:00 PM (All days)</p></div>
+    </div>
+    <div class="container copyright">© 2027 Department of Computer Science &amp; Engineering, Graphic Era University.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
