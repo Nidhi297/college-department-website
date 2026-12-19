@@ -53,9 +53,13 @@ if (contactForm) {
     var phone = document.getElementById("phone").value.trim();
     var subject = document.getElementById("subject").value.trim();
     var message = document.getElementById("message").value.trim();
+    var atPos = email.indexOf("@");
+    var dotPos = email.lastIndexOf(".");
+    var cleanPhone = phone.replace(/[\s+-]/g, "");
+
     var e1 = name === "" ? "Enter your full name." : "";
-    var e2 = (email.indexOf("@") === -1 || email.indexOf(".") === -1) ? "Enter a valid email." : "";
-    var e3 = (phone.length < 7 || phone.length > 15) ? "Enter 7–15 digits." : "";
+    var e2 = (atPos < 1 || dotPos < atPos + 2 || email.indexOf(" ") !== -1) ? "Enter a valid email." : "";
+    var e3 = (cleanPhone.length < 7 || cleanPhone.length > 15 || isNaN(cleanPhone)) ? "Enter a valid phone number (7–15 digits)." : "";
     var e4 = subject === "" ? "Enter a subject." : "";
     var e5 = message.length < 10 ? "Write at least 10 characters." : "";
 
