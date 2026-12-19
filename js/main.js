@@ -53,13 +53,21 @@ if (contactForm) {
     var phone = document.getElementById("phone").value.trim();
     var subject = document.getElementById("subject").value.trim();
     var message = document.getElementById("message").value.trim();
+    document.getElementById("formSuccess").style.display = "none";
+
     var atPos = email.indexOf("@");
     var dotPos = email.lastIndexOf(".");
     var cleanPhone = phone.replace(/[\s+-]/g, "");
+    var phoneDigitsOnly = true;
+    for (var p = 0; p < cleanPhone.length; p++) {
+      if (cleanPhone[p] < "0" || cleanPhone[p] > "9") {
+        phoneDigitsOnly = false;
+      }
+    }
 
     var e1 = name === "" ? "Enter your full name." : "";
-    var e2 = (atPos < 1 || dotPos < atPos + 2 || email.indexOf(" ") !== -1) ? "Enter a valid email." : "";
-    var e3 = (cleanPhone.length < 7 || cleanPhone.length > 15 || isNaN(cleanPhone)) ? "Enter a valid phone number (7–15 digits)." : "";
+    var e2 = (atPos < 1 || dotPos < atPos + 2 || dotPos === email.length - 1 || email.indexOf(" ") !== -1) ? "Enter a valid email." : "";
+    var e3 = (cleanPhone.length < 7 || cleanPhone.length > 15 || !phoneDigitsOnly) ? "Enter a valid phone number (7–15 digits)." : "";
     var e4 = subject === "" ? "Enter a subject." : "";
     var e5 = message.length < 10 ? "Write at least 10 characters." : "";
 
