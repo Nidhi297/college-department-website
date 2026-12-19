@@ -66,12 +66,6 @@ h3 { font-size: 20px; margin: 8px 0 4px; }
 input, select, textarea { width: 100%; padding: 10px 14px; border: 1px solid #d4d4d4; border-radius: 10px; font: inherit; font-size: 14px; }
 .empty-msg { display: none; text-align: center; color: #6b7280; padding: 16px; }
 
-/* Tables */
-.table-wrap { overflow-x: auto; border: 1px solid #e6e6e6; border-radius: 14px; }
-table { width: 100%; min-width: 660px; border-collapse: collapse; background: #fff; }
-th, td { border: 1px solid #e6e6e6; padding: 10px; text-align: center; font-size: 13px; }
-th { background: #141414; color: #fff; }
-
 /* Contact Form & Map */
 form label { display: block; font-size: 13px; font-weight: 600; margin: 10px 0 4px; }
 .error-text { color: #b42318; font-size: 12px; min-height: 16px; }
